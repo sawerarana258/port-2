@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sawera Rana - Frontend Developer Resume | Pakistan</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Poppins', 'Space Grotesk', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 40px 20px;
+        }
+
+        /* Resume Container */
+        .resume-wrapper {
+            max-width: 1100px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 24px;
+            box-shadow: 0 25px 60px rgba(0,0,0,0.25);
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+
+        /* Top Header with gradient */
+        .header-top {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            color: white;
+            padding: 45px 40px 35px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header-top::before {
+            content: '</>';
+            position: absolute;
+            right: 20px;
+            bottom: 10px;
+            font-size: 80px;
+            opacity: 0.08;
+            font-weight: bold;
+            font-family: monospace;
+        }
+
+        .name-title h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            margin-bottom: 8px;
+        }
+
+        .name-title .highlight-name {
+            background: linear-gradient(135deg, #a855f7, #6c63ff);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            display: inline-block;
+        }
+
+        .title-badge {
+            display: inline-block;
+            background: rgba(108, 99, 255, 0.25);
+            padding: 6px 18px;
+            border-radius: 40px;
+            font-size: 0.9rem;
+            margin-top: 12px;
+            border: 1px solid rgba(108, 99, 255, 0.4);
+        }
+
+        .availability {
+            margin-top: 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .available-badge {
+            background: #22c55e;
+            color: white;
+            padding: 5px 14px;
+            border-radius: 30px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        .location-badge {
+            background: rgba(255,255,255,0.15);
+            padding: 5px 14px;
+            border-radius: 30px;
+            font-size: 0.8rem;
+        }
+
+        /* Two Column Layout */
+        .resume-main {
+            display: grid;
+            grid-template-columns: 34% 66%;
+        }
+
+        /* Left Sidebar */
+        .sidebar {
+            background: #f8f9fc;
+            padding: 35px 25px;
+            border-right: 1px solid #e8e8ec;
+        }
+
+        .section {
+            margin-bottom: 32px;
+        }
+
+        .section-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #1a1a2e;
+            margin-bottom: 18px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            border-left: 3px solid #6c63ff;
+            padding-left: 12px;
+        }
+
+        .section-title i {
+            color: #6c63ff;
+            font-size: 1rem;
+        }
+
+        /* Contact Items */
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 14px;
+            font-size: 0.85rem;
+            color: #2d2d3a;
+            word-break: break-word;
+        }
+
+        .contact-item i {
+            width: 28px;
+            height: 28px;
+            background: linear-gradient(135deg, #6c63ff, #a855f7);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+        }
+
+        /* Skills */
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .skill-tag {
+            background: linear-gradient(135deg, #6c63ff, #a855f7);
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 500;
+        }
+
+        .skill-tag-light {
+            background: #e9e9ef;
+            color: #1a1a2e;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 500;
+        }
+
+        /* Education */
+        .edu-item {
+            margin-bottom: 18px;
+        }
+
+        .edu-item h4 {
+            color: #1a1a2e;
+            font-size: 0.95rem;
+            margin-bottom: 5px;
+        }
+
+        .edu-item p {
+            color: #666;
+            font-size: 0.8rem;
+            line-height: 1.4;
+        }
+
+        /* Right Content */
+        .main-content {
+            padding: 35px 35px 35px 30px;
+            background: white;
+        }
+
+        .profile-text {
+            color: #3a3a4a;
+            line-height: 1.7;
+            margin-bottom: 25px;
+            font-size: 0.9rem;
+        }
+
+        /* Projects */
+        .project-item {
+            margin-bottom: 22px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 18px;
+        }
+
+        .project-item:last-child {
+            border-bottom: none;
+        }
+
+        .project-title {
+            font-size: 1rem;
+            font-weight: 700;
+            color: #1a1a2e;
+            margin-bottom: 6px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .project-title i {
+            color: #6c63ff;
+            font-size: 0.9rem;
+        }
+
+        .project-desc {
+            color: #555;
+            font-size: 0.85rem;
+            line-height: 1.5;
+            margin-bottom: 8px;
+        }
+
+        .project-tech {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-top: 8px;
+        }
+
+        .tech-badge {
+            background: #f0f0f5;
+            color: #6c63ff;
+            padding: 3px 10px;
+            border-radius: 15px;
+            font-size: 0.7rem;
+            font-weight: 500;
+        }
+
+        /* Certification */
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-top: 10px;
+        }
+
+        .cert-item {
+            background: #f8f9fc;
+            padding: 12px;
+            border-radius: 12px;
+            border-left: 3px solid #6c63ff;
+        }
+
+        .cert-item h4 {
+            font-size: 0.85rem;
+            margin-bottom: 4px;
+            color: #1a1a2e;
+        }
+
+        .cert-item p {
+            font-size: 0.7rem;
+            color: #6c63ff;
+        }
+
+        /* Social Links */
+        .social-links {
+            display: flex;
+            gap: 12px;
+            margin-top: 15px;
+        }
+
+        .social-icon {
+            width: 35px;
+            height: 35px;
+            background: #e8e8ec;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #1a1a2e;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .social-icon:hover {
+            background: linear-gradient(135deg, #6c63ff, #a855f7);
+            color: white;
+            transform: translateY(-3px);
+        }
+
+        /* Footer */
+        .footer-note {
+            background: #1a1a2e;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 0.75rem;
+        }
+
+        /* Print Button */
+        .print-btn-container {
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        .print-btn {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            color: white;
+            border: none;
+            padding: 12px 32px;
+            border-radius: 50px;
+            font-size: 1rem;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: 0.3s;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .print-btn:hover {
+            transform: scale(1.05);
+            background: linear-gradient(135deg, #6c63ff, #a855f7);
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+                margin: 0;
+            }
+            .print-btn-container {
+                display: none;
+            }
+            .resume-wrapper {
+                box-shadow: none;
+                border-radius: 0;
+            }
+            .sidebar {
+                background: #f8f9fc;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .skill-tag, .available-badge, .location-badge, .contact-item i {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .resume-main {
+                grid-template-columns: 1fr;
+            }
+            .sidebar {
+                border-right: none;
+                border-bottom: 1px solid #e8e8ec;
+            }
+            .cert-grid {
+                grid-template-columns: 1fr;
+            }
+            .name-title h1 {
+                font-size: 2rem;
+            }
+            .header-top {
+                padding: 30px 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="resume-wrapper">
+        <!-- Header -->
+        <div class="header-top">
+            <div class="name-title">
+                <h1>Sawera <span class="highlight-name">Rana</span></h1>
+                <div class="title-badge">
+                    <i class="fas fa-code"></i> Frontend Developer
+                </div>
+                <div class="availability">
+                    <span class="available-badge">
+                        <i class="fas fa-circle" style="font-size: 8px; margin-right: 5px;"></i> Open to work
+                    </span>
+                    <span class="location-badge">
+                        <i class="fas fa-map-marker-alt"></i> Pakistan
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="resume-main">
+            <!-- Left Sidebar -->
+            <div class="sidebar">
+                <!-- Contact -->
+                <div class="section">
+                    <div class="section-title">
+                        <i class="fas fa-address-card"></i>
+                        <span>Contact</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>sawera.rana@dev.io</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>+92 316 6107048</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Sahiwal, Pakistan</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-github"></i>
+                        <span>github.com/sawerarana</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-linkedin"></i>
+                        <span>linkedin.com/in/sawerarana</span>
+                    </div>
+                </div>
+
+                <!-- Technical Skills -->
+                <div class="section">
+                    <div class="section-title">
+                        <i class="fas fa-laptop-code"></i>
+                        <span>Tech Skills</span>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">React.js</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">Tailwind CSS</span>
+                        <span class="skill-tag">HTML5/CSS3</span>
+                        <span class="skill-tag">Git & GitHub</span>
+                        <span class="skill-tag">Figma</span>
+                        <span class="skill-tag">Canva</span>
+                        <span class="skill-tag">REST APIs</span>
+                        <span class="skill-tag">Responsive Design</span>
+                        <span class="skill-tag">Bootstrap</span>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="section">
+                    <div class="section-title">
+                        <i class="fas fa-heart"></i>
+                        <span>Soft Skills</span>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag-light">Problem Solving</span>
+                        <span class="skill-tag-light">Team Collaboration</span>
+                        <span class="skill-tag-light">Quick Learner</span>
+                        <span class="skill-tag-light">Communication</span>
+                        <span class="skill-tag-light">Time Management</span>
+                        <span class="skill-tag-light">Attention to Detail</span>
+                    </div>
+                </div>
+
+                <!-- Education -->
+                <div class="section">
+                    <div class="section-title">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>Education</span>
+                    </div>
+                    <div class="edu-item">
+                        <h4>Bachelor of Information Technology</h4>
+                        <p>Govt Girls College | 2021 - 2025</p>
+                        <p style="color:#6c63ff; font-weight:500;">Grade: A+</p>
+                    </div>
+                    <div class="edu-item">
+                        <h4>Intermediate (ICS)</h4>
+                        <p>Sahiwal Board | 2019 - 2021</p>
+                        <p style="color:#6c63ff; font-weight:500;">Grade: A</p>
+                    </div>
+                </div>
+
+                <!-- Languages -->
+                <div class="section">
+                    <div class="section-title">
+                        <i class="fas fa-language"></i>
+                        <span>Languages</span>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag-light">Urdu (Native)</span>
+                        <span class="skill-tag-light">English (Fluent)</span>
+                    </div>
+                </div>
+
+                <!-- Social -->
+                <div class="section">
+                    <div class="section-title">
+                        <i class="fas fa-share-alt"></i>
+                        <span>Connect</span>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Main Content -->
+            <div class="main-content">
+                <!-- Profile -->
+                <div class="section">
+                    <div class="section-title">
+                        <i class="fas fa-user-astronaut"></i>
+                        <span>Professional Profile</span>
+                    </div>
+                    <div class="profile-text">
+                        Passionate Frontend Developer from Pakistan with a strong foundation in React.js, JavaScript, 
+                        and modern CSS frameworks. I craft responsive, high-performance web applications that deliver 
+                        exceptional user experiences. As a fresher, I bring fresh perspectives, creative problem-solving, 
+                        and an unstoppable hunger to learn and grow in the tech industry.
+                    </div>
+                </div>
+
+                <!-- Projects -->
+                <div class="section">
+                    <div class="section-title">
+                        <i class="fas fa-folder-open"></i>
+                        <span>Featured Projects</span>
+                    </div>
+
+                    <div class="project-item">
+                        <div class="project-title">
+                            <i class="fas fa-cloud-sun"></i> Weather App
+                        </div>
+                        <div class="project-desc">
+                            Real-time weather application using OpenWeather API. Displays current temperature, humidity, wind speed, 
+                            and 5-day forecast with dynamic icons based on weather conditions.
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">Tailwind CSS</span>
+                            <span class="tech-badge">REST API</span>
+                        </div>
+                    </div>
+
+                    <div class="project-item">
+                        <div class="project-title">
+                            <i class="fas fa-shopping-cart"></i> E-Commerce UI
+                        </div>
+                        <div class="project-desc">
+                            Product listing page with shopping cart functionality using React Context API. Includes product filtering, 
+                            cart management, and responsive design for all devices.
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">Context API</span>
+                            <span class="tech-badge">CSS3</span>
+                        </div>
+                    </div>
+
+                    <div class="project-item">
+                        <div class="project-title">
+                            <i class="fas fa-tasks"></i> Task Manager App
+                        </div>
+                        <div class="project-desc">
+                            Full-featured todo application with local storage persistence, dark/light mode toggle, 
+                            and drag-and-drop task organization.
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-badge">JavaScript</span>
+                            <span class="tech-badge">LocalStorage</span>
+                            <span class="tech-badge">HTML5/CSS3</span>
+                        </div>
+                    </div>
+
+                    <div class="project-item">
+                        <div class="project-title">
+                            <i class="fas fa-user"></i> Portfolio Website
+                        </div>
+                        <div class="project-desc">
+                            Modern, fully responsive portfolio website with smooth animations, theme switcher, 
+                            and interactive UI components.
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-badge">HTML5</span>
+                            <span class="tech-badge">CSS3</span>
+                            <span class="tech-badge">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certifications -->
+                <div class="section">
+                    <div class="section-title">
+                        <i class="fas fa-certificate"></i>
+                        <span>Certifications</span>
+                    </div>
+                    <div class="cert-grid">
+                        <div class="cert-item">
+                            <h4>React.js Certification</h4>
+                            <p>Desire Technology | 2024</p>
+                        </div>
+                        <div class="cert-item">
+                            <h4>JavaScript Algorithms & Data Structures</h4>
+                            <p>freeCodeCamp | 2024</p>
+                        </div>
+                        <div class="cert-item">
+                            <h4>Frontend Development Course</h4>
+                            <p>BanoQabil Institute | 2024</p>
+                        </div>
+                        <div class="cert-item">
+                            <h4>Responsive Web Design</h4>
+                            <p>Great Learning Academy | 2023</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interests -->
+                <div class="section">
+                    <div class="section-title">
+                        <i class="fas fa-heart"></i>
+                        <span>Interests & Hobbies</span>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag-light">📚 Reading Tech Blogs</span>
+                        <span class="skill-tag-light">🎨 UI/UX Design</span>
+                        <span class="skill-tag-light">💻 Open Source</span>
+                        <span class="skill-tag-light">🏏 Cricket</span>
+                        <span class="skill-tag-light">✈️ Traveling</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer-note">
+            <i class="fas fa-code"></i> Available for freelance & full-time opportunities | References available upon request
+        </div>
+    </div>
+
+    <!-- Print Button -->
+    <div class="print-btn-container">
+        <button class="print-btn" onclick="window.print()">
+            <i class="fas fa-download"></i> Download Resume (PDF)
+        </button>
+    </div>
+
+    <script>
+        // Optional: Add smooth print experience
+        console.log('Professional Resume Ready - Pakistan Address');
+    </script>
+</body>
+</html>

@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Sawera Rana | Frontend Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-code">&lt;/&gt;</span> SaweraRana
+            </a>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                
+            </ul>
+            <div class="theme-toggle-container">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <div class="hero-badge">
+                    <span class="pulse-dot"></span> Available for work
+                </div>
+                <h1 class="glow-text">Building <span class="highlight">digital dreams</span> into reality</h1>
+                <p>Crafting high-performance, responsive, and user-centric web experiences. I turn ideas into breathtaking interfaces.</p>
+                <div class="btn-group">
+                    <a href="#projects" class="btn btn-primary">
+                        <i class="fas fa-terminal"></i> View Work
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <i class="fas fa-paper-plane"></i> Let's Talk
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number" data-count="12">0</span>
+                        <span class="stat-label">+ Projects</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="8">0</span>
+                        <span class="stat-label">Technologies</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="100">0</span>
+                        <span class="stat-label">% Dedication</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="code-card">
+                    <div class="code-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span>portfolio.tsx</span>
+                    </div>
+                    <div class="code-body">
+                        <pre><code><span class="code-keyword">const</span> <span class="code-func">developer</span> = {
+    name: <span class="code-string">"Sawera Rana"</span>,
+    role: <span class="code-string">"Frontend Developer"</span>,
+    passion: [<span class="code-string">"React"</span>, <span class="code-string">"Tailwind"</span>, <span class="code-string">"Figma"</span>],
+    dream: <span class="code-string">"Build amazing web experiences"</span>
+}</code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">01 / ABOUT ME</span>
+                <h2 class="section-title">Who Am I?</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>I'm Sawera Rana, a passionate frontend developer based in Pakistan, excited about crafting modern, blazing-fast, and responsive web applications. I specialize in React, Tailwind CSS, and bringing designs to life with smooth interactions.</p>
+                    <p>As a fresher, I bring fresh perspectives, strong problem-solving skills, and a hunger to learn and grow. My goal is to build products that not only look stunning but also provide an exceptional user experience across all devices.</p>
+                    <div class="about-highlight">
+                        <i class="fas fa-quote-left"></i>
+                        Code is poetry when it's clean, responsive, and meaningful.
+                    </div>
+                    <a href="resume.html" class="btn-resume" id="downloadResume">
+                        <i class="fas fa-download"></i> Download Resume
+                    </a>
+                </div>
+                <div class="about-cards">
+                    <div class="floating-card">
+                        <i class="fas fa-code"></i>
+                        <h4>Clean Code</h4>
+                        <p>Maintainable & scalable architecture</p>
+                    </div>
+                    <div class="floating-card">
+                        <i class="fas fa-mobile-alt"></i>
+                        <h4>Fully Responsive</h4>
+                        <p>Perfect on any device</p>
+                    </div>
+                    <div class="floating-card">
+                        <i class="fas fa-rocket"></i>
+                        <h4>Performance</h4>
+                        <p>Lightning fast load times</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">02 / TECH STACK</span>
+                <h2 class="section-title">Tools I Master</h2>
+            </div>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3><i class="fas fa-laptop-code"></i> Frontend</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item" data-skill="85">
+                            <div class="skill-info">
+                                <span>React</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" data-width="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-skill="80">
+                            <div class="skill-info">
+                                <span>JavaScript</span>
+                                <span class="skill-percent">80%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" data-width="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-skill="90">
+                            <div class="skill-info">
+                                <span>HTML5/CSS3</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" data-width="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-skill="85">
+                            <div class="skill-info">
+                                <span>Tailwind CSS</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" data-width="85"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-badge-group">
+                    <div class="badge-icon"><i class="fab fa-figma"></i> Figma</div>
+                    <div class="badge-icon"><i class="fab fa-git-alt"></i> Git</div>
+                    <div class="badge-icon"><i class="fab fa-github"></i> GitHub</div>
+                    <div class="badge-icon"><i class="fas fa-paintbrush"></i> Canva</div>
+                    <div class="badge-icon"><i class="fab fa-css3-alt"></i> Tailwind</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="03 / certifications">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">03 / CERTIFICATIONS</span>
+                <h2 class="section-title">My <span class="highlight">Achievements</span></h2>
+            </div>
+            <div class="certifications-grid">
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="cert-content">
+                        <h3>Frontend Development Course</h3>
+                        <p class="cert-issuer">BanoQabil Institute</p>
+                        <p class="cert-desc">Completed comprehensive frontend development program covering HTML5, CSS3, JavaScript, and modern web technologies. Built multiple real-world projects during the course.</p>
+                        <div class="cert-meta">
+                            <span><i class="fas fa-calendar-alt"></i> 2024</span>
+                            <span><i class="fas fa-trophy"></i> Grade: A+</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <i class="fab fa-react"></i>
+                    </div>
+                    <div class="cert-content">
+                        <h3>React.js Certification</h3>
+                        <p class="cert-issuer">Desire Technology</p>
+                        <p class="cert-desc">Specialized training in React.js including hooks, context API, state management, routing, and building scalable single-page applications.</p>
+                        <div class="cert-meta">
+                            <span><i class="fas fa-calendar-alt"></i> 2024</span>
+                            <span><i class="fas fa-certificate"></i> Certified</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <i class="fab fa-free-code-camp"></i>
+                    </div>
+                    <div class="cert-content">
+                        <h3>JavaScript Algorithms & Data Structures</h3>
+                        <p class="cert-issuer">freeCodeCamp</p>
+                        <p class="cert-desc">Mastered JavaScript fundamentals, ES6 syntax, regular expressions, debugging, and basic data structures through hands-on projects.</p>
+                        <div class="cert-meta">
+                            <span><i class="fas fa-calendar-alt"></i> 2024</span>
+                            <span><i class="fas fa-code"></i> 300+ Hours</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <div class="cert-content">
+                        <h3>Responsive Web Design</h3>
+                        <p class="cert-issuer">Great Learning Academy</p>
+                        <p class="cert-desc">Learned responsive design principles, flexbox, grid, media queries, and mobile-first approach to create websites that work on all devices.</p>
+                        <div class="cert-meta">
+                            <span><i class="fas fa-calendar-alt"></i> 2023</span>
+                            <span><i class="fas fa-check-circle"></i> Completed</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+
+<section id="projects" class="projects">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">04 / PORTFOLIO</span>
+            <h2 class="section-title">Featured <span class="highlight">Works</span></h2>
+        </div>
+        <div class="projects-filter">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="react">React</button>
+            <button class="filter-btn" data-filter="vanilla">Vanilla JS</button>
+            <button class="filter-btn" data-filter="design">UI/UX</button>
+        </div>
+        <div class="projects-grid" id="projectsGrid"></div>
+    </div>
+</section>
+
+<!-- Testimonials Section -->
+<section id="testimonials" class="testimonials">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">05 / TESTIMONIALS</span>
+            <h2 class="section-title">What People <span class="highlight">Say</span></h2>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <i class="fas fa-quote-left"></i>
+                <p>"Sawera is a talented frontend developer with great attention to detail. Her React skills are impressive!"</p>
+                <div class="testimonial-author">
+                    <h4>Muhammad Ali</h4>
+                    <p class="author-title">Senior Developer</p>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <i class="fas fa-quote-left"></i>
+                <p>"Very professional and dedicated. She delivers clean, responsive code on time."</p>
+                <div class="testimonial-author">
+                    <h4>Sara Khan</h4>
+                    <p class="author-title">UI/UX Designer</p>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <i class="fas fa-quote-left"></i>
+                <p>"Great problem solver! Her portfolio speaks volumes about her skills."</p>
+                <div class="testimonial-author">
+                    <h4>Ahmed Raza</h4>
+                    <p class="author-title">Project Manager</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Contact Section -->
+
+<section id="contact" class="contact">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">06 / CONNECT</span>
+            <h2 class="section-title">Let's Work Together</h2>
+        </div>
+        <div class="contact-wrapper">
+            <div class="contact-left">
+                <h3>Have a project in mind?</h3>
+                <p>I'm looking for my first opportunity! If you need a passionate frontend developer who's eager to learn and contribute, let's connect.</p>
+                <div class="contact-info-list">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:sawerarana258@gmail.com" class="contact-link">sawerarana258@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <a href="tel:+923166107048" class="contact-link">+92 316 6107048</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Pakistan (Remote/Relocate)</span>
+                    </div>
+                </div>
+                <div class="social-icons">
+                    <a href="https://github.com/sawerarana" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/sawerarana" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://twitter.com/sawerarana" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="https://instagram.com/sawerarana" target="_blank"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="contact-right">
+                <form id="contactForm">
+                    <div class="input-group">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="email" placeholder="Email Address" required>
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="input-group">
+                        <textarea id="message" rows="4" placeholder="Tell me about your project..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary submit-btn">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                    <div id="formMessage" class="form-message"></div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Sawera Rana | Built with <i class="fas fa-heart"></i> HTML, CSS & JavaScript</p>
+            <p class="footer-tagline">Frontend Developer | Fresher | Open to opportunities</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
