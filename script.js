@@ -171,7 +171,7 @@ const projectsData = [
         tech: ['React', 'API', 'Tailwind'], 
         category: 'react', 
         image: '/images/2.png' ,  // Apni image path
-        demoLink: '/3/admin.html',  // Apna live demo link
+        demoLink: '3/admin.html',  // Apna live demo link
         codeLink: 'https://github.com/sawerarana/weather-app'  // Apna GitHub link
     },
     { 
